@@ -5,7 +5,7 @@
 
 > Turn local audio into reviewable five-line drum notation instead of accepting a black-box transcription.
 
-Free Community Edition drum transcription software for local audio-to-drum notation and reviewable five-line score evidence.
+Free Community Edition software for audio to MIDI drums, local drum transcription, and reviewable five-line notation evidence.
 
 Backbeat Forge is a local drum-transcription workbench for turning a full mix or isolated drum stem into readable, editable five-line drum notation with PDF and General MIDI delivery.
 
