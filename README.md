@@ -3,7 +3,9 @@
 [![Community Edition: Free](https://img.shields.io/badge/Community_Edition-Free-16a34a?style=for-the-badge)](https://hannes-software.com/backbeat-forge/download/)
 [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/backbeat-forge/download/) [![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/backbeat-forge/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/backbeat-forge/)
 
-> Hear the pocket. Read the part. Forge the drum chart.
+> Turn local audio into reviewable five-line drum notation instead of accepting a black-box transcription.
+
+Free Community Edition drum transcription software for local audio-to-drum notation and reviewable five-line score evidence.
 
 Backbeat Forge is a local drum-transcription workbench for turning a full mix or isolated drum stem into readable, editable five-line drum notation with PDF and General MIDI delivery.
 
