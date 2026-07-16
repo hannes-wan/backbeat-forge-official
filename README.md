@@ -64,9 +64,10 @@ Export the corrected current draft as a printable multi-page PDF drum chart or c
 - MIDI export writes General MIDI percussion on channel 10 with velocity and articulation-aware notes.
 - Exports consume the current edited score, not an older analysis snapshot.
 
-### Community Edition is free; optional licensed workflows extend the tool
+### Full unlock
 
 - Community keeps drum detection and five-line score viewing available for evaluation.
+- One permanent in-app purchase unlocks every paid feature. Apple or Microsoft manages purchase and restore; there is no subscription, Team tier, account, activation code, or device binding.
 
 ## Community Edition is genuinely useful
 
