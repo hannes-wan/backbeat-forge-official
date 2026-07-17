@@ -9,20 +9,26 @@ Free Community Edition software for audio to MIDI drums, local drum transcriptio
 
 Backbeat Forge is a local drum-transcription workbench for turning a full mix or isolated drum stem into readable, editable five-line drum notation with PDF and General MIDI delivery.
 
-**Backbeat Forge Community Edition is free to download and use.** Drum detection and five-line score viewing for evaluating the transcription before enabling optional licensed editing and export workflows.
+**Backbeat Forge Community Edition is free to download and use.** Drum detection and five-line score viewing let you evaluate the transcription before enabling optional licensed editing and export workflows.
 
 [Download Community Edition](https://hannes-software.com/backbeat-forge/download/) · [Product guide](https://hannes-software.com/backbeat-forge/) · [Help](https://hannes-software.com/backbeat-forge/help/) · [Report a bug](https://github.com/hannes-wan/backbeat-forge-official/issues/new?template=bug_report.yml)
 
-## Download Backbeat Forge 0.1.5
+## Download Backbeat Forge 0.1.6
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [backbeat-forge-0.1.5-linux-x64.AppImage](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.5/backbeat-forge-0.1.5-linux-x64.AppImage) | Portable Linux desktop package |
-| Linux x64 (DEB) | [backbeat-forge-0.1.5-linux-x64.deb](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.5/backbeat-forge-0.1.5-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
-| Linux x64 (RPM) | [backbeat-forge-0.1.5-linux-x64.rpm](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.5/backbeat-forge-0.1.5-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
-| Windows x64 | [backbeat-forge-0.1.5-windows-x64-setup.exe](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.5/backbeat-forge-0.1.5-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [backbeat-forge-0.1.6-linux-x64.AppImage](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.6/backbeat-forge-0.1.6-linux-x64.AppImage) | Portable Linux desktop package |
+| Linux x64 (DEB) | [backbeat-forge-0.1.6-linux-x64.deb](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.6/backbeat-forge-0.1.6-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
+| Linux x64 (RPM) | [backbeat-forge-0.1.6-linux-x64.rpm](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.6/backbeat-forge-0.1.6-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
+| Windows x64 | [backbeat-forge-0.1.6-windows-x64-setup.exe](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.6/backbeat-forge-0.1.6-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/backbeat-forge/download/).
+
+## System requirements
+
+- **Windows:** Windows 10 or Windows 11 on x64.
+- **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE (AppImage, DEB, and RPM packages).
+- **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
 ## Why Backbeat Forge exists
 
@@ -64,10 +70,10 @@ Export the corrected current draft as a printable multi-page PDF drum chart or c
 - MIDI export writes General MIDI percussion on channel 10 with velocity and articulation-aware notes.
 - Exports consume the current edited score, not an older analysis snapshot.
 
-### Full unlock
+### Optional licensed workflows
 
 - Community keeps drum detection and five-line score viewing available for evaluation.
-- One permanent in-app purchase unlocks every paid feature. Apple or Microsoft manages purchase and restore; there is no subscription, Team tier, account, activation code, or device binding.
+- Optional licensed workflows can be enabled on top; see the website for details. There is no subscription, Team tier, account, activation code, or device binding.
 
 ## Community Edition is genuinely useful
 
