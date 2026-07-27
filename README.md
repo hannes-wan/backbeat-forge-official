@@ -13,14 +13,14 @@ Backbeat Forge is a local drum-transcription workbench for turning a full mix or
 
 [Download Community Edition](https://hannes-software.com/backbeat-forge/download/) · [Product guide](https://hannes-software.com/backbeat-forge/) · [Help](https://hannes-software.com/backbeat-forge/help/) · [Report a bug](https://github.com/hannes-wan/backbeat-forge-official/issues/new?template=bug_report.yml)
 
-## Download Backbeat Forge 0.1.6
+## Download Backbeat Forge 0.1.8
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [backbeat-forge-0.1.6-linux-x64.AppImage](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.6/backbeat-forge-0.1.6-linux-x64.AppImage) | Portable Linux desktop package |
-| Linux x64 (DEB) | [backbeat-forge-0.1.6-linux-x64.deb](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.6/backbeat-forge-0.1.6-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
-| Linux x64 (RPM) | [backbeat-forge-0.1.6-linux-x64.rpm](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.6/backbeat-forge-0.1.6-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
-| Windows x64 | [backbeat-forge-0.1.6-windows-x64-setup.exe](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.6/backbeat-forge-0.1.6-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [backbeat-forge-0.1.8-linux-x64.AppImage](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.8/backbeat-forge-0.1.8-linux-x64.AppImage) | Portable Linux desktop package |
+| Linux x64 (DEB) | [backbeat-forge-0.1.8-linux-x64.deb](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.8/backbeat-forge-0.1.8-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
+| Linux x64 (RPM) | [backbeat-forge-0.1.8-linux-x64.rpm](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.8/backbeat-forge-0.1.8-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
+| Windows x64 | [backbeat-forge-0.1.8-windows-x64-setup.exe](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.8/backbeat-forge-0.1.8-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/backbeat-forge/download/).
 
@@ -73,7 +73,6 @@ Export the corrected current draft as a printable multi-page PDF drum chart or c
 ### Optional licensed workflows
 
 - Community keeps drum detection and five-line score viewing available for evaluation.
-- Optional licensed workflows can be enabled on top; see the website for details. There is no subscription, Team tier, account, activation code, or device binding.
 
 ## Community Edition is genuinely useful
 
