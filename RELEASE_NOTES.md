@@ -1,7 +1,7 @@
 **Backbeat Forge Community Edition is free to download and use.**
 
-Backbeat Forge improves the installed drum-separation workflow with clearer progress, reliable workbench layout, and packaged ONNX Runtime resources.
+Backbeat Forge 0.1.9 keeps Professional features unlocked when an installed license is refreshed after startup.
 
-- The installed application imports an exact full mix, runs HTDemucs drum separation and transcription, and binds the resulting score and stems to that source.
-- The desktop workbench keeps separation progress readable, lays out score and evidence panels more reliably, and packages the ONNX Runtime resources required by the HTDemucs path.
-- Windows installer acceptance also observes analysis progress and model status before retaining the score and separated-stem evidence.
+- MIDI and PDF export now react immediately to a valid Professional license instead of reopening the license window with stale startup permissions.
+- Advanced drum-score editing and groove-aware quantization use the same refreshed license state, keeping all paid workflows consistent.
+- License refresh is now verified across the complete six-feature Professional toolset, including both export paths, while Community startup behavior remains unchanged.
