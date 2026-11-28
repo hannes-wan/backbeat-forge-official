@@ -1,7 +1,7 @@
 **Backbeat Forge Community Edition is free to download and use.**
 
-Backbeat Forge 0.1.9 keeps Professional features unlocked when an installed license is refreshed after startup.
+Backbeat Forge 0.1.10 adds official Apple Silicon and Intel macOS support for local drum transcription, five-line drum notation, and MIDI export via a signed universal DMG and Mac App Store package.
 
-- MIDI and PDF export now react immediately to a valid Professional license instead of reopening the license window with stale startup permissions.
-- Advanced drum-score editing and groove-aware quantization use the same refreshed license state, keeping all paid workflows consistent.
-- License refresh is now verified across the complete six-feature Professional toolset, including both export paths, while Community startup behavior remains unchanged.
+- Brings offline HTDemucs drum separation, onset detection, five-line percussion notation review, and MIDI export to Apple Silicon and Intel macOS with Developer ID signing, Apple notarization, and stapled Gatekeeper verification.
+- Adds sandboxed Mac App Store packaging with StoreKit non-consumable permanent unlock support and export-compliance metadata.
+- Synchronizes Linux, Windows, and macOS release manifests and store packaging identifiers on version 0.1.10.

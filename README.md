@@ -1,7 +1,7 @@
 # Backbeat Forge
 
 [![Community Edition: Free](https://img.shields.io/badge/Community_Edition-Free-16a34a?style=for-the-badge)](https://hannes-software.com/backbeat-forge/download/)
-[![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/backbeat-forge/download/) [![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/backbeat-forge/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/backbeat-forge/)
+[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/backbeat-forge/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/backbeat-forge/download/) [![macOS](https://img.shields.io/badge/macOS-Desktop-64748b?style=flat-square&logo=apple)](https://hannes-software.com/backbeat-forge/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/backbeat-forge/)
 
 > Turn local audio into reviewable five-line drum notation instead of accepting a black-box transcription.
 
@@ -13,14 +13,15 @@ Backbeat Forge is a local drum-transcription workbench for turning a full mix or
 
 [Download Community Edition](https://hannes-software.com/backbeat-forge/download/) · [Product guide](https://hannes-software.com/backbeat-forge/) · [Help](https://hannes-software.com/backbeat-forge/help/) · [Report a bug](https://github.com/hannes-wan/backbeat-forge-official/issues/new?template=bug_report.yml)
 
-## Download Backbeat Forge 0.1.9
+## Download Backbeat Forge 0.1.10
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [backbeat-forge-0.1.9-linux-x64.AppImage](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.9/backbeat-forge-0.1.9-linux-x64.AppImage) | Portable Linux desktop package |
-| Linux x64 (DEB) | [backbeat-forge-0.1.9-linux-x64.deb](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.9/backbeat-forge-0.1.9-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
-| Linux x64 (RPM) | [backbeat-forge-0.1.9-linux-x64.rpm](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.9/backbeat-forge-0.1.9-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
-| Windows x64 | [backbeat-forge-0.1.9-windows-x64-setup.exe](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.9/backbeat-forge-0.1.9-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [backbeat-forge-0.1.10-linux-x64.AppImage](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.10/backbeat-forge-0.1.10-linux-x64.AppImage) | Portable Linux desktop package |
+| Linux x64 (DEB) | [backbeat-forge-0.1.10-linux-x64.deb](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.10/backbeat-forge-0.1.10-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
+| Linux x64 (RPM) | [backbeat-forge-0.1.10-linux-x64.rpm](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.10/backbeat-forge-0.1.10-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
+| macOS universal | [backbeat-forge-0.1.10-macos-universal.dmg](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.10/backbeat-forge-0.1.10-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [backbeat-forge-0.1.10-windows-x64-setup.exe](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.10/backbeat-forge-0.1.10-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/backbeat-forge/download/).
 
@@ -28,6 +29,7 @@ Checksums, installation notes, and the complete platform matrix live on the [off
 
 - **Windows:** Windows 10 or Windows 11 on x64.
 - **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE (AppImage, DEB, and RPM packages).
+- **macOS:** a current 64-bit macOS release.
 - **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
 ## Why Backbeat Forge exists
