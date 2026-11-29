@@ -13,6 +13,16 @@ Backbeat Forge is a local drum-transcription workbench for turning a full mix or
 
 [Download Community Edition](https://hannes-software.com/backbeat-forge/download/) · [Product guide](https://hannes-software.com/backbeat-forge/) · [Help](https://hannes-software.com/backbeat-forge/help/) · [Report a bug](https://github.com/hannes-wan/backbeat-forge-official/issues/new?template=bug_report.yml)
 
+<!-- HANNES_STUDIO_HERO_START -->
+### Hear & See It Live — Zero Subscription, 100% Offline
+
+**Turn local mixes, drum stems, or GM drum MIDI into editable five-line percussion notation with printable PDF & Channel-10 MIDI export.**
+
+[![Watch Interactive Audio A/B Demo](https://img.shields.io/badge/▶_Hear_Live_Audio_A%2FB-Watch_Walkthrough-2563eb?style=for-the-badge)](https://hannes-software.com/watch/backbeat-forge/?utm_source=github&utm_medium=readme&utm_campaign=backbeat-forge-hero) [![YouTube Short](https://img.shields.io/badge/YouTube-10s_Ear_Test-dc2626?style=for-the-badge&logo=youtube)](https://hannes-software.com/watch/backbeat-forge/)
+
+[![backbeat-forge desktop workbench](https://hannes-software.com/assets/backbeat-forge/screenshots/score-editing-c5a0b7a76a.webp)](https://hannes-software.com/watch/backbeat-forge/?utm_source=github&utm_medium=readme&utm_campaign=backbeat-forge-hero)
+<!-- HANNES_STUDIO_HERO_END -->
+
 ## Download Backbeat Forge 0.1.10
 
 | Platform | Package | Use it when |
