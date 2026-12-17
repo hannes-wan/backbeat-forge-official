@@ -1,8 +1,8 @@
 **Backbeat Forge Community Edition is free to download and use.**
 
-Refine busy drum fills with tighter grid velocity control and cleaner single-step tempo undo across five-line percussion notation and General MIDI output.
+Stability and audio-engine hardening for offline drum transcription, five-line percussion notation, and GM MIDI export.
 
-- On dense sixteenth-note drum transcription grids, dragging velocity now edits the exact kit-piece hit you click even when the adjacent onset is selected.
-- Adjusting tempo during score playback and drum notation review now collapses into a single Undo step even when the window repaints mid-drag.
+- Hardened HTDemucs drum stem separation, onset detection, and five-line drum score engraving with strict NaN/subnormal guards and bounded audio decoding.
+- Switched project persistence and MIDI/PDF export writes to atomic regular-file IO with safer modal dialogs and split-pane layout handling across Windows, macOS, and Linux.
 
 For features and platform downloads, see the official [Backbeat Forge product page](https://hannes-software.com/backbeat-forge/).

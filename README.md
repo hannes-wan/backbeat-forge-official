@@ -17,7 +17,7 @@
 
 [Why Backbeat Forge](#why-backbeat-forge) · [Compare](#how-backbeat-forge-compares) · [Pipeline](#drum-transcription-pipeline) · [Workflow](#full-mix-to-drum-chart-playbook) · [GM Drum Map](#five-line-drum-notation-and-gm-channel-10-map) · [DAW & Print](#score-editing-pdf-and-daw-midi-handoff) · [Editions](#community-edition-vs-optional-licensed-editions) · [Downloads](#downloads) · [FAQ](#frequently-asked-questions)
 
-![Backbeat Forge drum transcription workbench displaying waveform, local stem controls, hit grid, and synchronized five-line percussion sheet music.](https://images.hannes-software.com/assets/backbeat-forge/screenshots/workbench-overview-2a24ca5f70.webp)
+![Backbeat Forge drum transcription workbench displaying waveform, local stem controls, hit grid, and synchronized five-line percussion sheet music.](https://images.hannes-software.com/assets/backbeat-forge/screenshots/workbench-overview-3ec95dd904.webp)
 
 <sub><strong>Backbeat Forge</strong> native desktop workbench — drop a full song or isolated drum stem, follow every kick, snare, tom, and cymbal across real five-line percussion engraving and the synchronized beat grid, and verify hits against the recording offline.</sub>
 
@@ -114,7 +114,7 @@ Song / Stem / Drum MIDI
 | **Isolated kit recording / drum stem** | **Drum stem** | Bypasses separation for sharper transients and faster direct onset + kit-piece classification |
 | **Electronic kit or DAW drum MIDI** | **Import MIDI** | Maps General MIDI percussion notes (including standard aliases) straight onto the five-line drum staff |
 
-![Backbeat Forge drum stem separation and synchronized playback across the five-line score and beat grid.](https://images.hannes-software.com/assets/backbeat-forge/screenshots/drum-stem-workflow-0dd9949661.webp)
+![Backbeat Forge drum stem separation and synchronized playback across the five-line score and beat grid.](https://images.hannes-software.com/assets/backbeat-forge/screenshots/drum-stem-workflow-7c3d7f0f46.webp)
 
 <sub><strong>Synchronized Five-Line Score &amp; Beat Grid</strong> — compare every detected kick, snare, tom, and cymbal hit against the backing mix in real time with Auto-scroll enabled.</sub>
 
@@ -126,7 +126,7 @@ Do not fix a song from bar 1 straight through to bar 120 without testing setting
 2. **Match the Written grid to the feel:** Use **sixteenth notes** for straight rock, pop, and funk grooves; check **triplet** subdivisions on blues or jazz shuffles before dragging any notes.
 3. **Verify with contrast in the Floating Stem Mixer:** Solo **Drums** to confirm whether a soft onset survived separation, lower drums to check if another instrument triggered a false hit, and keep master volume matched so loudness never fools your judgment of velocity.
 
-![Backbeat Forge playback review looping a highlighted fill while balancing drums against the backing mix in the stem mixer.](https://images.hannes-software.com/assets/backbeat-forge/screenshots/playback-review-0e0141eec4.webp)
+![Backbeat Forge playback review looping a highlighted fill while balancing drums against the backing mix in the stem mixer.](https://images.hannes-software.com/assets/backbeat-forge/screenshots/playback-review-0a248c9a06.webp)
 
 <sub><strong>Floating 4-Stem Mixer &amp; Loop Review</strong> — loop a tricky fill, balance Drums, Bass, Vocals, and Other live without altering the written score, and save mixer state inside your <code>.bforge</code> project.</sub>
 
@@ -154,7 +154,7 @@ Whether you are learning **how to read drum sheet music** or mapping exported **
 > [!IMPORTANT]
 > **Quick test on our built-in 8-bar `Pocket Study` (`106 BPM`):** On beat 4 of bar 4, listen for a **cross-stick followed by three descending toms** — in the exported GM Channel 10 MIDI, those four hits map cleanly to notes **`37 → 50 → 47 → 45`**. [Hear `Full mix`, `Drums only`, and `No drums` right on hannes-software.com →](https://hannes-software.com/backbeat-forge/#media-samples)
 
-![Backbeat Forge MIDI import and beat grid showing aligned kick, snare, and hi-hat timing alongside per-hit velocity stems.](https://images.hannes-software.com/assets/backbeat-forge/screenshots/midi-import-657cfb23b9.webp)
+![Backbeat Forge MIDI import and beat grid showing aligned kick, snare, and hi-hat timing alongside per-hit velocity stems.](https://images.hannes-software.com/assets/backbeat-forge/screenshots/midi-import-8fffc17153.webp)
 
 <sub><strong>Beat Grid &amp; Velocity Lane</strong> — inspect microtiming, hit placement, and per-strike dynamics across kick, snare, toms, and cymbals directly under the five-line drum score.</sub>
 
@@ -170,7 +170,7 @@ With **Professional** or **Team**, polish the reviewed draft directly on the fiv
 - **Velocity & articulations:** Sculpt ghost notes (`( )`), accents (`>`), open hi-hats, side-stick/rimshots, ride bells, and cymbal chokes in the inspector above the staff (v0.1.16 refines velocity dragging on tight grids and collapses tempo edits into a single Undo step).
 - **Apply grid (Quantization):** Tidy readable notation *after* correcting kit pieces so syncopation and intentional groove feel stay intact rather than mechanically flat.
 
-![Backbeat Forge five-line drum score editor with a closed hi-hat hit selected and kit piece, articulation, and velocity controls active.](https://images.hannes-software.com/assets/backbeat-forge/screenshots/score-editing-a1c22354e6.webp)
+![Backbeat Forge five-line drum score editor with a closed hi-hat hit selected and kit piece, articulation, and velocity controls active.](https://images.hannes-software.com/assets/backbeat-forge/screenshots/score-editing-513c1ee454.webp)
 
 <sub><strong>Five-Line Percussion Editor (Pro / Team)</strong> — click any notehead on the staff to change kit piece, playing technique, or velocity; score view and printable PDF share the exact same engraving semantics.</sub>
 
@@ -208,13 +208,13 @@ With **Professional** or **Team**, polish the reviewed draft directly on the fiv
 
 <div id="downloads"></div>
 
-## Download Backbeat Forge 0.1.16
+## Download Backbeat Forge 0.1.17
 
 Backbeat Forge Community Edition is free to download and use.
 
-- **Linux x64 (AppImage)** [backbeat-forge-0.1.16-linux-x64.AppImage](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.16/backbeat-forge-0.1.16-linux-x64.AppImage) · 156.2 MiB
-- **macOS universal** [backbeat-forge-0.1.16-macos-universal.dmg](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.16/backbeat-forge-0.1.16-macos-universal.dmg) · 176.7 MiB
-- **Windows x64** [backbeat-forge-0.1.16-windows-x64-setup.exe](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.16/backbeat-forge-0.1.16-windows-x64-setup.exe) · 170.6 MiB
+- **Linux x64 (AppImage)** [backbeat-forge-0.1.17-linux-x64.AppImage](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.17/backbeat-forge-0.1.17-linux-x64.AppImage) · 156.3 MiB
+- **macOS universal** [backbeat-forge-0.1.17-macos-universal.dmg](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.17/backbeat-forge-0.1.17-macos-universal.dmg) · 177.0 MiB
+- **Windows x64** [backbeat-forge-0.1.17-windows-x64-setup.exe](https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.17/backbeat-forge-0.1.17-windows-x64-setup.exe) · 170.8 MiB
 
 [SHA-256 checksums](SHA256SUMS) · [Installation help](https://hannes-software.com/backbeat-forge/download/)
 
