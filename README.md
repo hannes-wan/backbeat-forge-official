@@ -208,6 +208,14 @@ With **Professional** or **Team**, polish the reviewed draft directly on the fiv
 
 <div id="downloads"></div>
 
+<!-- HANNES_STUDIO_HERO_START -->
+### Turn a song into drum sheet music
+
+[![Transcribe drums from a recording](https://images.hannes-software.com/assets/backbeat-forge/screenshots/workbench-overview-3ec95dd904.webp)](https://hannes-software.com/watch/backbeat-forge/?utm_source=github&utm_medium=readme&utm_campaign=backbeat-forge-hero)
+
+[Watch the walkthrough](https://hannes-software.com/watch/backbeat-forge/?utm_source=github&utm_medium=readme&utm_campaign=backbeat-forge-hero)
+<!-- HANNES_STUDIO_HERO_END -->
+
 ## Download Backbeat Forge 0.1.18
 
 Backbeat Forge Community Edition is free to download and use.
