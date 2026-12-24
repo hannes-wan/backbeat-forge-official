@@ -13,6 +13,14 @@ Import a full mix or a drum stem. Follow the kick, snare and cymbals on a five-l
 
 [Download Community Edition](https://hannes-software.com/backbeat-forge/download/) · [Watch demo](https://hannes-software.com/watch/backbeat-forge/) · [Product guide](https://hannes-software.com/backbeat-forge/) · [Help](https://hannes-software.com/backbeat-forge/help/) · [Report a bug](https://github.com/hannes-wan/backbeat-forge-official/issues/new?template=bug_report.yml)
 
+<!-- HANNES_STUDIO_HERO_START -->
+### Turn a song into drum sheet music
+
+[![Transcribe drums from a recording](https://images.hannes-software.com/assets/backbeat-forge/screenshots/workbench-overview-5d49783162.webp)](https://hannes-software.com/watch/backbeat-forge/?utm_source=github&utm_medium=readme&utm_campaign=backbeat-forge-hero)
+
+[Watch the walkthrough](https://hannes-software.com/watch/backbeat-forge/?utm_source=github&utm_medium=readme&utm_campaign=backbeat-forge-hero)
+<!-- HANNES_STUDIO_HERO_END -->
+
 ## Download Backbeat Forge 0.1.19
 
 | Platform | Package | Use it when |
